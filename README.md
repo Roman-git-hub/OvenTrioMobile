@@ -145,7 +145,7 @@ Powered by a native C++ multimedia engine, FFmpeg, and Android media technologie
 
 **Architecture:**
 
-- ARM64 (`arm64-v8a`)
+- ARM64 (arm64-v8a), x86_64
 
 ## 📦 Releases
 

@@ -78,7 +78,7 @@ Powered by a native C++ multimedia engine, FFmpeg, and Android media technologie
 ### 🎙️ Recorder
 
 - Screen recording.
-- System audio recording.
+- System audio recording, where permitted by the source app.
 - Microphone recording.
 - Combined screen and audio recording.
 - Recording quality and frame rate configuration.
